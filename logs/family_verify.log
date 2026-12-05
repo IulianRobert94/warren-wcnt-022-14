@@ -1,0 +1,53 @@
+1. Polynomial identities (symbolic in m, n):
+  OK   D(n-m)+D(11m+1)-D(n+m)-1 == -(9/2) m F
+  OK   Y^2-886V^2+3522 == -1329 F   (Y=1329m+121, V=3n-1)
+2. The unit of Z[sqrt(886)]:
+  OK   a^2 - 886 b^2 == 1
+  OK   quadunit(4*886) == a + b*w (fundamental unit)
+  OK   b == 0 mod 3
+  OK   A^2 - 886 B^2 == 1
+  OK   A == 1 mod 1329
+  OK   886*B == 0 mod 1329
+  OK   B == 0 mod 3
+3. The seed:
+  OK   s0 has norm -3522
+  OK   Y0^2 - 886 V0^2 == -3522
+  OK   Y0 == 121 mod 1329
+  OK   V0 == 2 mod 3
+  OK   Y0 > 121 and V0 > 0
+4. First members j = 0..5 (exact check of the dodecahedral identity):
+  OK   j=0: m,n integral
+  OK   j=0: F(m,n)=0
+  OK   j=0: D(n-m)+D(11m+1)-D(n+m) == 1
+  OK   j=0: n-m > 11m+1 >= 12, m increasing
+     m = 521323917738390717691601588865089
+     n = 7758799258013582503247976666445324
+     (a,b,c) = (n-m, 11m+1, n+m) = [7237475340275191785556375077580235, 5734563095122297894607617477515980, 8280123175751973220939578255310413]
+  OK   j=1: m,n integral
+  OK   j=1: F(m,n)=0
+  OK   j=1: D(n-m)+D(11m+1)-D(n+m) == 1
+  OK   j=1: n-m > 11m+1 >= 12, m increasing
+     m = 125038860034962076485398497535083878082351460070662589150940676053990885859560573673
+     n = 1860937857351418453618371226287187950629885810588038341029034141321027250889514999220
+     (a,b,c) = (n-m, 11m+1, n+m) = [1735898997316456377132972728752104072547534350517375751878093465267036365029954425547, 1375427460384582841339383472885922658905866060777288480660347436593899744455166310404, 1985976717386380530103769723822271828712237270658700930179974817375018136749075572893]
+  OK   j=2: m,n integral
+  OK   j=2: F(m,n)=0
+  OK   j=2: D(n-m)+D(11m+1)-D(n+m) == 1
+  OK   j=2: n-m > 11m+1 >= 12, m increasing
+     j=2: m has 134 digits
+  OK   j=3: m,n integral
+  OK   j=3: F(m,n)=0
+  OK   j=3: D(n-m)+D(11m+1)-D(n+m) == 1
+  OK   j=3: n-m > 11m+1 >= 12, m increasing
+     j=3: m has 184 digits
+  OK   j=4: m,n integral
+  OK   j=4: F(m,n)=0
+  OK   j=4: D(n-m)+D(11m+1)-D(n+m) == 1
+  OK   j=4: n-m > 11m+1 >= 12, m increasing
+     j=4: m has 235 digits
+  OK   j=5: m,n integral
+  OK   j=5: F(m,n)=0
+  OK   j=5: D(n-m)+D(11m+1)-D(n+m) == 1
+  OK   j=5: n-m > 11m+1 >= 12, m increasing
+     j=5: m has 285 digits
+ALL CHECKS PASSED

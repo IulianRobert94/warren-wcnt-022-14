@@ -1,0 +1,13 @@
+p=-11 q=2 B=-5316 Dd=31896 Nn=-507168 #classes=8 unit_digits=25 hits=886 period=886 first=[1, -1, 1, 886, [1, 2, 2], [-1, 1, 1]] firstpt_digits=35 onS=1
+p=-11 q=3 B=-5297 Dd=47673 Nn=-519008 #classes=4 unit_digits=15 hits=10594 period=31782 first=[1, -1, 4, 31782, [2, 1, 1], [1, -1, -1]] firstpt_digits=62 onS=1
+p=-13 q=9 B=-8059 Dd=217593 Nn=-787088 #classes=4 unit_digits=55 hits=16118 period=48354 first=[2, 1, 0, 48354, [1, 2, 1], [-1, 1, -1]] firstpt_digits=32 onS=1
+p=-14 q=3 B=-10949 Dd=98541 Nn=-1344068 #classes=12 unit_digits=86 hits=21898 period=21898 first=[4, 1, 0, 21898, [1, 2, 1], [-1, 1, -1]] firstpt_digits=40 onS=1
+p=-15 q=19 B=-6641 Dd=378537 Nn=2402224 #classes=8 unit_digits=21 hits=26564 period=39846 first=[3, -1, 1, 39846, [1, 1, 2], [-1, -1, 1]] firstpt_digits=14 onS=1
+p=-19 q=3 B=-27409 Dd=246681 Nn=-4476608 #classes=12 unit_digits=91 hits=164454 period=164454 first=[2, 1, 1, 164454, [1, 2, 1], [-1, 1, -1]] firstpt_digits=52 onS=1
+p=-20 q=11 B=-30669 Dd=1012077 Nn=-5298156 #classes=24 unit_digits=208 hits=61338 period=20446 first=[7, -1, 0, 20446, [1, 2, 2], [-1, 1, 1]] firstpt_digits=32 onS=1
+p=-22 q=9 B=-41863 Dd=1130301 Nn=-8297588 #classes=4 unit_digits=63 hits=83726 period=251178 first=[2, 1, 4, 251178, [1, 2, 1], [-1, 1, -1]] firstpt_digits=235 onS=1
+p=-23 q=3 B=-48641 Dd=437769 Nn=-9511280 #classes=8 unit_digits=46 hits=97282 period=291846 first=[2, 1, 4, 291846, [1, 2, 1], [-1, 1, -1]] firstpt_digits=159 onS=1
+p=-23 q=9 B=-47939 Dd=1294353 Nn=-9942968 #classes=8 unit_digits=159 hits=191756 period=95878 first=[1, -1, 0, 95878, [2, 1, 1], [1, -1, -1]] firstpt_digits=78 onS=1
+p=-25 q=6 B=-62284 Dd=1121112 Nn=-13757216 #classes=8 unit_digits=10 hits=31142 period=93426 first=[1, -1, 3, 93426, [2, 1, 1], [1, -1, -1]] firstpt_digits=34 onS=1
+p=-26 q=17 B=-65391 Dd=3334941 Nn=-13449348 #classes=48 unit_digits=347 hits=261564 period=43594 first=[2, -1, 1, 43594, [1, 2, 2], [-1, 1, 1]] firstpt_digits=293 onS=1
+p=-27 q=41 B=-9811 Dd=1206753 Nn=63263032 #classes=8 unit_digits=101 hits=39244 period=58866 first=[4, -1, 5, 58866, [1, 1, 2], [-1, -1, 1]] firstpt_digits=559 onS=1
